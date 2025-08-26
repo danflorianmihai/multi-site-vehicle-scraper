@@ -1,3 +1,12 @@
+📝 Project Overview: Vehicle Listings Scraper App
+🎯 The Problem
+Searching for second-hand 3.5-ton vehicles across multiple websites can be time-consuming and inconsistent. Each platform presents listings differently, and manually comparing prices, features, and seller details is inefficient—especially when you're looking for the best deals.
+💡 The Solution
+This app simplifies the process by automatically collecting and comparing vehicle listings from three major platforms:
+•	Autovit.ro
+•	Autoscout24.ro
+•	Mobile.de/ro
+It allows users to define what kind of vehicle they’re looking for (e.g., year, mileage, transmission type), and then the app searches all three websites for matching listings. Once it finds up to 20 of the cheapest results, it generates a clean report with all the relevant details.
 ⚙️ How It Works
 1.	User Input via GUI
 •	The app opens a simple interface where the user selects vehicle characteristics (e.g., year, mileage, transmission).
