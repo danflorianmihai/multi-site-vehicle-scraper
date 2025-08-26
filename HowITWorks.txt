@@ -1,0 +1,25 @@
+⚙️ How It Works
+1.	User Input via GUI
+•	The app opens a simple interface where the user selects vehicle characteristics (e.g., year, mileage, transmission).
+•	These preferences guide the search.
+2.	Automated Search
+•	The app visits each website and looks for listings that match the user’s criteria.
+•	It extracts key details like price, year, mileage, features, power, engine size, transmission, condition, registration country, seller type, and contact info.
+•	It also tries to capture the location of the vehicle, if available.
+3.	Smart Filtering
+•	The app collects up to 20 matching listings, prioritizing the cheapest ones, esclduing the damaged vehicles.
+•	Listings are sorted in ascending order by price.
+4.	Report Generation
+•	Once the listings are collected, the app creates a report (CSV or Excel).
+•	This report can be saved, shared, or used for further analysis.
+________________________________________
+✅ Why It Works Well
+•	Efficiency: It saves hours of manual searching and comparison.
+•	Consistency: All listings are formatted the same way, making them easy to compare.
+•	Customization: Users can tailor the search to their exact needs.
+•	Transparency: The app adjusts prices for VAT when needed and clearly shows seller type and contact info.
+________________________________________
+📈 How It’s Helpful
+•	For buyers: Quickly find the best deals across multiple platforms.
+•	For evaluators: Easily gather market data for valuation reports.
+•	For businesses: Monitor vehicle availability and pricing trends.
